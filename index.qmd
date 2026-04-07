@@ -6,9 +6,6 @@ This is a Quarto website.
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
-```{r}
-1 + 1
-```
 
 
 [My PDF](2026-04-02_Carson.pdf)

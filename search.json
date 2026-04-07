@@ -1,10 +1,24 @@
 [
   {
+    "objectID": "blogs.html",
+    "href": "blogs.html",
+    "title": "My Thoughts",
+    "section": "",
+    "text": "Logan’s Throughts"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "logan-johnson-website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\nMy PDF"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "About this site\nMy PDF"
   },
   {
     "objectID": "my-name.html",
@@ -12,12 +26,5 @@
     "title": "Logan Johnson",
     "section": "",
     "text": "I am Logan Johnson"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "logan-johnson-website",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
   }
 ]

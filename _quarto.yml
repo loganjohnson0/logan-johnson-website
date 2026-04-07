@@ -10,6 +10,11 @@ website:
       - about.qmd
       - href: my-name.qmd
         text: Logan Johnson
+      - href: blogs.qmd
+        text: Logan's Blog Posts
+    right: 
+      - href: cv.qmd
+        text: CV
 
 format:
   html:

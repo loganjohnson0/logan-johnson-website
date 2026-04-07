@@ -1,0 +1,6 @@
+---
+title: "My Thoughts"
+format: html
+---
+
+Logan's Throughts
